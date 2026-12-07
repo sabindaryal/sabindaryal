@@ -123,22 +123,7 @@ I’m a developer focused on creating seamless digital experiences. I work mainl
 
 ---
 
-## 🌿 Field Notes — UEL Basecamp
 
-I’m studying **BSc (Hons) Computer Science (Web and Mobile Technologies)** at the **University of East London**.
-
-**Modules shaping the route:**
-
-| Stage | Modules |
-|------|---------|
-| **Year 1** | Information Systems Modelling & Design, Software Development, Maths for Computing, Computer Systems & Networks, Web Technologies, Mental Wealth: Professional Life |
-| **Year 2** | Database Systems, Data Structures & Algorithms, Web & Mobile App Development, Advanced Programming, Data Communications & Networks |
-| **Year 3** | Computer & Network Security, Artificial Intelligence, Mental Wealth: Professional Life |
-
-**Why it matters:**  
-UEL’s applied, work-based learning complements how I build — practical, iterative, and grounded in real constraints. The **Mental Wealth** modules are a good reminder that adaptability is a developer’s strongest tool.
-
----
 
 ## 🌄 Current Route — What I’m Learning
 
