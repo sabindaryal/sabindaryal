@@ -1,146 +1,197 @@
-<!--- Sabind Aryal - Professional GitHub Profile README --->
+# 🇳🇵 Sabind Aryal
 
-<h1 align="center">Hi 👋, I'm Sabind Aryal</h1>
-<h3 align="center">Building innovative cross-platform solutions | Flutter Developer | Tech Enthusiast</h3>
+### Software Engineer · Founder @ Oxyous Technologies · MSc Computer Science
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sabindaryal&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://github.com/sabindaryal?tab=followers">
-    <img src="https://img.shields.io/github/followers/sabindaryal?label=Follow&style=social" alt="GitHub followers" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<i>From the Himalayas to the world — building software that solves real problems.\</i>
+\</p>
 
----
-
-### 🚀 About Me
-
-I'm a passionate developer focused on creating seamless digital experiences. With expertise in **Flutter**, **JavaScript**, and modern backend integrations, I build apps that solve real-world problems — from food delivery and ride-sharing to smart accounting and workforce management.
-
-- 🔭 I’ve published **5+ production-grade apps** on the Google Play Store
-- 🌱 Currently expanding my skills in **MERN stack** & **Networking fundamentals**
-- 💬 Ask me about **Flutter, Firebase, UI/UX, and API integration**
-- ⚡ Fun fact: Everything is fun when you're building something meaningful!
+\<p align="center">
+&#x20; \<a href="[https://sabind.oxyous.com](https://sabind.oxyous.com)">\<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20My%20World-7E00ED?style=for-the-badge](https://img.shields.io/badge/PORTFOLIO-Visit%20My%20World-7E00ED?style=for-the-badge)" />\</a>
+&#x20; \<a href="[https://oxyous.com](https://oxyous.com)">\<img src="[https://img.shields.io/badge/COMPANY-Oxyous%20Technologies-111111?style=for-the-badge](https://img.shields.io/badge/COMPANY-Oxyous%20Technologies-111111?style=for-the-badge)" />\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/sabind-aryal-a6673a276/](https://www.linkedin.com/in/sabind-aryal-a6673a276/)">\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\</p>
 
 ---
 
-## 📱 Featured Projects
+```text
+    /\        NEPAL  →  GLOBAL
+   /  \       BUILDING WITHOUT BORDERS
+  /____\      
+ /      \     DREAM. BUILD. LAUNCH.
+/________\    
+```
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍽️ Dady's Kitchen</h3>
-      <p>Multi-vendor food delivery app. Explore menus, order from multiple outlets, and pay seamlessly.</p>
-      <p><strong>Tech:</strong> Flutter, Firebase, Payment Gateway</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.nct.daddyskitchen&hl=en&gl=US" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚗 Carvillaz</h3>
-      <p>Vehicle booking & ride-sharing platform. Book rides, rent vehicles, and make secure payments.</p>
-      <p><strong>Tech:</strong> Flutter, Geolocation, Payment SDK</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.nct.carvillaz&hl=en&gl=US" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📋 Upasthit</h3>
-      <p>Attendance management system for institutions & organizations. Track, record, and generate reports effortlessly.</p>
-      <p><strong>Tech:</strong> Flutter, SQLite, PDF Generation</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.nct.upasthiti&hl=en&gl=US" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 SmartKarobar</h3>
-      <p>Accounting app for SMEs — manage finances, track expenses, generate invoices, monitor performance.</p>
-      <p><strong>Tech:</strong> Flutter, Charts, Local Storage</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.nct.smartkarobar&hl=en&gl=US" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" colspan="2">
-      <h3>🛠️ NCT Support</h3>
-      <p>Organization-focused support app: track staff activities, generate customer tickets, manage clients & products. Streamlines internal operations & support.</p>
-      <p><strong>Tech:</strong> Flutter, Firebase, Role-based Auth</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.nct.supportapp" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+## 01 / The Engineer
+
+I'm Sabind Aryal, a software engineer and entrepreneur from **Nepal**, currently based in London, UK.
+
+I started my journey building mobile applications with Flutter. Over time, that evolved into developing complete software products — from mobile and Windows applications to full-stack web platforms and production infrastructure.
+
+I care about more than writing code. I care about architecture, performance, usability, maintainability, and getting software into the hands of real users.
+
+- **4+ years** of software development experience
+- **18 production applications** shipped
+- Experience across **iOS, Android, Windows and Web**
+- Founder of **Oxyous Technologies Pvt. Ltd.**
+- Currently pursuing **MSc Computer Science at the University of East London**
+
+> सपना नेपालमा, निर्माण संसारका लागि।
+>
+> *Dreams from Nepal. Building for the world.*
+
+## 02 / What I've Built
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📱 Mobile & Desktop Engineering
+
+Building cross-platform applications with Flutter and Dart.
+
+- POS and business management systems
+- Restaurant and hospitality platforms
+- Attendance and workforce management
+- Inventory and e-commerce applications
+- Hardware-integrated desktop applications
+- REST API and backend integrations
+
+**18 apps shipped to production.**
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🌐 Full-Stack Engineering
+
+Building and deploying complete web platforms.
+
+- Next.js and React applications
+- PostgreSQL database architecture
+- Backend and API development
+- Authentication and admin systems
+- Docker-based deployments
+- Linux, Nginx and VPS infrastructure
+
+**From architecture to production deployment.**
+
+\</td>
+\</tr>
+\</table>
+
+## 03 / Selected Projects
+
+| Project           | What it does                           | Technologies            |
+| ----------------- | -------------------------------------- | ----------------------- |
+| **Smart Karobar** | POS, inventory and business management | Flutter, Provider, MVVM |
+| **Restro-MS**     | Restaurant operations and billing      | Flutter, MVVM           |
+| **Kaicho**        | Vending machine hardware integration   | Flutter, Hardware       |
+| **Upasthiti**     | Attendance management                  | Flutter, Provider       |
+| **Carvillaz**     | Vehicle marketplace and booking        | Flutter, REST APIs      |
+| **Maitigaun**     | Community application                  | Flutter, BLoC           |
+| **Paiso**         | AI-powered financial management        | Next.js, PostgreSQL, AI |
+| **Merosnap**      | QR-based event photography platform    | Web, Backend            |
+
+Explore the complete collection of applications and live products:
+
+\<p align="center">
+&#x20; \<a href="[https://sabind.oxyous.com/#apps](https://sabind.oxyous.com/#apps)">VIEW MY PROJECTS →\</a>
+\</p>
+
+## 04 / Building @ Oxyous
+
+### Oxyous Technologies Pvt. Ltd.
+
+**Founder & Software Engineer · 2025 — Present**
+
+I founded Oxyous to turn ideas into useful digital products.
+
+At Oxyous, I work across the entire product lifecycle:
+
+- Product planning and technical architecture
+- Full-stack application development
+- Database design and API engineering
+- Deployment and infrastructure management
+- Production maintenance and optimisation
+
+**Our philosophy:**
+
+`Dream. Build. Launch.`
+
+🌐 [https://oxyous.com](https://oxyous.com)
+
+## 05 / My Engineering Toolkit
+
+\<p align="center">
+&#x20; \<b>LANGUAGES\</b>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=dart,js,ts,java,html,css,sql](https://skillicons.dev/icons?i=dart,js,ts,java,html,css,sql)" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>MOBILE & FRONTEND\</b>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,react,nextjs,tailwind](https://skillicons.dev/icons?i=flutter,react,nextjs,tailwind)" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>BACKEND & DATABASE\</b>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mysql,mongodb,firebase](https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mysql,mongodb,firebase)" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>INFRASTRUCTURE & TOOLS\</b>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,linux,nginx,git,github,postman,idea,vscode](https://skillicons.dev/icons?i=docker,linux,nginx,git,github,postman,idea,vscode)" />
+\</p>
+
+**Architecture & Engineering:** MVC · MVVM · BLoC · Provider · REST APIs · SOLID principles · Database Design
+
+## 06 / Academic Journey
+
+### 🎓 University of East London (UEL)
+
+**MSc Computer Science** · United Kingdom
+
+Currently expanding my knowledge in:
+
+- Advanced computer science and software engineering
+- Big Data Analytics and distributed data processing
+- Java, Spring Boot and backend engineering
+- Software architecture and system design
+- Data analysis and emerging technologies
+
+### 🎓 Pokhara University
+
+**Bachelor of Computer Applications (BCA)**
+
+Crimson College of Technology, Nepal
+
+CGPA: 3.4 / 4.0 · 2022–2026
+
+## 07 / Beyond the Terminal
+
+Not everything is about code.
+
+- 🏔️ Exploring mountains, nature and new places
+- 📚 Reading Kafka, Dostoevsky, Camus and Nietzsche
+- ✏️ Drawing and creative exploration
+- 🧠 Learning how technology, philosophy and people connect
+
+I believe good engineering comes from curiosity beyond engineering.
+
+## 08 / Find Me Across the Internet
+
+\<p align="center">   \<a href="[https://sabind.oxyous.com](https://sabind.oxyous.com)">\<img src="[https://img.shields.io/badge/Portfolio-7E00ED?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-7E00ED?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a>   \<a href="[https://github.com/sabindaryal](https://github.com/sabindaryal)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>   \<a href="[https://www.linkedin.com/in/sabind-aryal-a6673a276/](https://www.linkedin.com/in/sabind-aryal-a6673a276/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>   \<a href="mailto\:sabindaryal\@gmail.com">\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>   \<a href="[https://www.instagram.com/sabind_art](https://www.instagram.com/sabind_art)">\<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />\</a> \</p>
 
 ---
 
-## 🧰 Tech Stack
+\<p align="center">
+&#x20; \<b>नेपालबाट सुरु, संसारसम्मको यात्रा।\</b>\<br/>
+&#x20; \<i>Started in Nepal. Built for the world.\</i>
+\</p>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="45" height="45" alt="Dart" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="45" height="45" alt="Firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45" height="45" alt="Express.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" />
-</p>
+\<p align="center">
+&#x20; \<code>Dream → Design → Develop → Deploy → Repeat.\</code>
+\</p>
 
----
-
-## 🌱 What I'm Learning
-
-- 🧩 **MERN** (MongoDB, Express, React, Node.js) — full-stack web development
-- 🌐 **Networking fundamentals** — protocols, security, and system design
-
-> 💡 _Got learning resources or collaboration ideas? Feel free to reach out!_
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/sabind-aryal-a6673a276/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/sabind_art" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://github.com/sabindaryal" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sabindaryal&show_icons=true&theme=gruvbox_light&hide_border=true&bg_color=ffffff00" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabindaryal&theme=soft&hide_border=true&background=FFFFFF00" alt="Streak Stats" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabindaryal&layout=compact&theme=gruvbox_light&hide_border=true&bg_color=ffffff00" alt="Top Languages" width="45%" />
-</p>
-
----
-
-### ✨ “Code, Create, Innovate — Everything is fun when you're passionate.”
-
-**Thanks for visiting my GitHub!** Feel free to explore my repositories, star your favorites, or reach out for collaboration. Have a great day! 😄
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sabindaryal&label=VISITORS&color=7E00ED&style=flat-square](https://komarev.com/ghpvc/?username=sabindaryal\&label=VISITORS\&color=7E00ED\&style=flat-square)" />
+\</p>
